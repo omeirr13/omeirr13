@@ -22,13 +22,6 @@ let omeir = {
 <a href="https://auth.geeksforgeeks.org/user/omeir5ck5/profile" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="omeir5ck5/profile" height="30" width="40" /></a>
 </p> -->
 
-<!-- <p align="center">
-	<a href="https://github.com/omeirr13">
-<!-- 		<img height="180em" src="https://github-readme-stats.vercel.app/api?username=omeirr13&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/> -->
-		<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=omeirr13&layout=compact&langs_count=8&theme=algolia"/>
-	</a>
-<!-- </p> --> -->
-
 ![Contribution Graph](./profile-3d-contrib/profile-green-animate.svg)
 
 <!-- <h3 align="left">Languages and Tools:</h3>
